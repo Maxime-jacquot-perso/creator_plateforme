@@ -1,0 +1,155 @@
+{
+  "@@locale": "fr",
+
+  "appName": "Creator Platform",
+  "@appName": {
+    "description": "Le nom de l'application"
+  },
+
+  "common_cancel": "Annuler",
+  "common_save": "Enregistrer",
+  "common_delete": "Supprimer",
+  "common_edit": "Modifier",
+  "common_confirm": "Confirmer",
+  "common_loading": "Chargement...",
+  "common_error": "Erreur",
+  "common_success": "Succès",
+  "common_retry": "Réessayer",
+  "common_back": "Retour",
+  "common_next": "Suivant",
+  "common_done": "Terminé",
+  "common_search": "Rechercher",
+
+  "auth_login": "Connexion",
+  "auth_register": "Inscription",
+  "auth_logout": "Déconnexion",
+  "auth_email": "Email",
+  "auth_password": "Mot de passe",
+  "auth_confirmPassword": "Confirmer le mot de passe",
+  "auth_forgotPassword": "Mot de passe oublié ?",
+  "auth_dontHaveAccount": "Vous n'avez pas de compte ?",
+  "auth_alreadyHaveAccount": "Vous avez déjà un compte ?",
+  "auth_signIn": "Se connecter",
+  "auth_signUp": "S'inscrire",
+  "auth_firstName": "Prénom",
+  "auth_lastName": "Nom",
+  "auth_username": "Nom d'utilisateur",
+  "auth_birthDate": "Date de naissance",
+  "auth_phoneNumber": "Numéro de téléphone",
+  "auth_address": "Adresse",
+  "auth_city": "Ville",
+  "auth_country": "Pays",
+  "auth_postalCode": "Code postal",
+  "auth_gender": "Genre",
+  "auth_gender_male": "Homme",
+  "auth_gender_female": "Femme",
+  "auth_gender_other": "Autre",
+
+  "creator_profile": "Profil créateur",
+  "creator_followers": "Abonnés",
+  "creator_following": "Abonnements",
+  "creator_posts": "Publications",
+  "creator_subscribe": "S'abonner",
+  "creator_subscribed": "Abonné",
+  "creator_price_per_month": "{price} €/mois",
+  "@creator_price_per_month": {
+    "description": "Prix d'abonnement mensuel",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "creator_bio": "Biographie",
+  "creator_content": "Contenu",
+  "creator_private_profile": "Profil privé",
+  "creator_subscribe_to_view": "Abonnez-vous pour voir le contenu",
+
+  "content_image": "Image",
+  "content_video": "Vidéo",
+  "content_free": "Gratuit",
+  "content_subscription": "Abonnement requis",
+  "content_payPerView": "Paiement à l'unité",
+  "content_buy": "Acheter",
+  "content_price": "{price} €",
+  "@content_price": {
+    "description": "Prix du contenu",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "content_download": "Télécharger",
+  "content_download_authorized": "Téléchargement autorisé",
+  "content_request_download": "Demander l'autorisation",
+
+  "agency_dashboard": "Tableau de bord agence",
+  "agency_creators": "Créateurs",
+  "agency_revenue": "Revenus",
+  "agency_analytics": "Statistiques",
+  "agency_revenue_share": "Répartition des revenus",
+  "agency_default_share": "Part par défaut : {percentage}%",
+  "@agency_default_share": {
+    "description": "Part de l'agence par défaut",
+    "placeholders": {
+      "percentage": {
+        "type": "String"
+      }
+    }
+  },
+
+  "subscription_active": "Actif",
+  "subscription_cancelled": "Annulé",
+  "subscription_expired": "Expiré",
+  "subscription_pending": "En attente",
+  "subscription_manage": "Gérer l'abonnement",
+  "subscription_cancel": "Annuler l'abonnement",
+
+  "referral_code": "Code de parrainage",
+  "referral_your_code": "Votre code : {code}",
+  "@referral_your_code": {
+    "description": "Code de parrainage de l'utilisateur",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referral_share": "Partager mon code",
+  "referral_earnings": "Gains du parrainage",
+  "referral_commission_subscription": "10% sur les abonnements",
+  "referral_commission_purchase": "5% sur les achats",
+
+  "settings_title": "Paramètres",
+  "settings_profile": "Profil",
+  "settings_language": "Langue",
+  "settings_theme": "Thème",
+  "settings_notifications": "Notifications",
+  "settings_privacy": "Confidentialité",
+  "settings_security": "Sécurité",
+  "settings_payment": "Paiement",
+  "settings_about": "À propos",
+
+  "error_network": "Erreur de connexion réseau",
+  "error_server": "Erreur serveur",
+  "error_unauthorized": "Non autorisé",
+  "error_notFound": "Ressource non trouvée",
+  "error_unknown": "Erreur inconnue",
+  "error_validation": "Erreur de validation",
+  "error_email_invalid": "Email invalide",
+  "error_password_short": "Le mot de passe doit contenir au moins 8 caractères",
+  "error_passwords_dont_match": "Les mots de passe ne correspondent pas",
+
+  "validation_required": "Ce champ est requis",
+  "validation_email": "Email invalide",
+  "validation_min_length": "Minimum {length} caractères",
+  "@validation_min_length": {
+    "description": "Validation de longueur minimale",
+    "placeholders": {
+      "length": {
+        "type": "int"
+      }
+    }
+  }
+}
